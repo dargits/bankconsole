@@ -1,0 +1,3 @@
+Ban Huu Su|HuuSuDev|password|2.5E7|0986751|false|USER
+NguyenAn|NguyenAnDev|password|5.0E7|4664031|false|USER
+NguyenAnhTuan|AnhTuan|password|3.5E7|3061753|false|USER
